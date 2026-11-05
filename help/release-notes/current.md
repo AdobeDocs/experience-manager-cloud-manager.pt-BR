@@ -1,6 +1,6 @@
 ---
-title: Notas de versão do Cloud Manager 2026.10.0
-description: Saiba mais sobre o lançamento do Cloud Manager 2026.10.0 no Adobe Managed Services.
+title: Notas de versão do Cloud Manager 2026.11.0
+description: Saiba mais sobre o lançamento do Cloud Manager 2026.11.0 no Adobe Managed Services.
 feature: Release Information
 exl-id: cc1dc94b-129d-4de7-8e57-8fc5dcba7d9f
 TQID: 'https://experienceleague.adobe.com/4zfTpSYuFwrJZ-oeL1SObT14v2Rd--Z1hKn5JllHAro'
@@ -21,34 +21,34 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 14893646d1f46cf53a9b5e40123a28613fdb9f6d
+source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 8%
 ---
 
-# Notas de versão do Cloud Manager 2026.10.0 no Adobe Managed Services {#release-notes}
+# Notas de versão do Cloud Manager 2026.11.0 no Adobe Managed Services {#release-notes}
 
 <!-- add "hold: true" to metadata above to be able to commit/merge to Main WITHOUT Publishig -->
 
 <!-- RELEASE WIKI  https://wiki.corp.adobe.com/display/DMSArchitecture/Cloud+Manager+2025.04.0+Release -->
 
-Saiba mais sobre a versão do [!UICONTROL Cloud Manager] 2026.10.0 no Adobe Managed Services.
+Saiba mais sobre a versão do [!UICONTROL Cloud Manager] 2026.11.0 no Adobe Managed Services.
 
 Consulte também as [notas de versão atuais do Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/release-notes/home).
 
 ## Datas de lançamento {#release-date}
 
-A data de lançamento do [!UICONTROL Cloud Manager] 2026.10.0 é quinta-feira, 1º de outubro de 2026.
+A data de lançamento do [!UICONTROL Cloud Manager] 2026.11.0 é quinta-feira, 5 de novembro de 2026.
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-A próxima versão planejada é quinta-feira, 5 de novembro de 2026.
+A próxima versão planejada é quinta-feira, 3 de dezembro de 2026.
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## Novos recursos {#new-features}
 
-Não há novos recursos significativos na versão de outubro de 2026 do Cloud Manager no AMS.
+Não há novos recursos significativos na versão de novembro de 2026 do Cloud Manager no AMS.
 
 
 ## Programas do Beta {#beta-program}
@@ -70,7 +70,7 @@ Para participar da Beta, entre em contato com o engenheiro de sucesso do cliente
 
 ## Correções de erros {#bug-fixes}
 
-* O teste de segurança pós-implantação falha intermitentemente. Em programas do Adobe Managed Services, a verificação de configuração SSL do teste de segurança pós-implantação falha intermitentemente em muitos programas e, em seguida, passa por nova tentativa, causando falhas desnecessárias de pipeline. A verificação foi estabilizada para que não falhe mais inesperadamente. (CMGR-79870)
+* O teste de segurança pós-implantação falha intermitentemente. Em programas do Adobe Managed Services, a verificação de configuração SSL do teste de segurança pós-implantação falha intermitentemente em muitos programas e, em seguida, passa por nova tentativa, causando falhas desnecessárias de pipeline. A verificação foi atualizada para que não falhe mais incorretamente. (CMGR-79870)
 
 <!--
 Known Issues {#known-issues}
