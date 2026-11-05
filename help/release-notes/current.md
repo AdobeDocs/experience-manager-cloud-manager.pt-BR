@@ -21,10 +21,10 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 772379fc5c641fcde07165a2beb2d49e964b481d
+source-git-commit: b48085c8209c0802f6f2d321865bd1a1ee786139
 workflow-type: tm+mt
-source-wordcount: '358'
-ht-degree: 8%
+source-wordcount: '324'
+ht-degree: 9%
 ---
 
 # Notas de versão do Cloud Manager 2026.11.0 no Adobe Managed Services {#release-notes}
@@ -48,29 +48,37 @@ A próxima versão planejada é quinta-feira, 3 de dezembro de 2026.
 
 ## Novos recursos {#new-features}
 
-Não há novos recursos significativos na versão de novembro de 2026 do Cloud Manager no AMS.
+### Pipelines no nível da Web para o AEM Managed Services {#web-tier-pipelines}
 
+O Cloud Manager agora oferece suporte a Pipelines de camada da Web dedicados para programas AMS, permitindo que as equipes implantem configurações de nível da Dispatcher e da Web independentemente de implantações de pilha completa. Isso permite uma iteração mais rápida em alterações no nível da Web, ao mesmo tempo que reduz execuções desnecessárias de pipeline completo.
+
+Quando um Pipeline no nível da Web é configurado, os pipelines de pilha completa ignoram automaticamente a implantação no nível da Web desse ambiente para evitar conflitos de implantação. A remoção do Pipeline no nível da Web restaura o comportamento de implantação padrão automaticamente. <!-- CMGR-27553 -->
+
+Consulte [Pipelines de configuração no nível da Web](/help/overview/ci-cd-pipelines.md#web-tier-config-pipelines).
 
 ## Programas do Beta {#beta-program}
 
-Para obter acesso exclusivo aos recursos futuros antes do lançamento geral, participe dos programas beta da Cloud Manager.
+Não há oportunidades de programa beta disponíveis no momento.
+
+<!--
+To get exclusive access to upcoming features before their general release, participate in Cloud Manager's beta programs.
 
 >[!IMPORTANT]
 >
->As versões do Beta contêm problemas e são fornecidas sem garantia de nenhum tipo. A Adobe não tem nenhuma obrigação de manter, corrigir, atualizar, alterar, modificar ou oferecer suporte (por meio dos Serviços de suporte da Adobe ou de outra forma) às versões beta. Os clientes usam versões beta por sua conta e risco. Não confie no funcionamento ou no desempenho correto das versões beta, nem em qualquer documentação ou material que as acompanhe. Os recursos e as APIs na versão beta estão sujeitos a alterações sem aviso prévio. Qualquer uso das versões beta é totalmente de responsabilidade do cliente.
+>Beta releases contain issues and are provided without warranty of any kind. Adobe has no obligation to maintain, correct, update, change, modify or otherwise support (through Adobe Support Services or otherwise) the beta releases. Customers use beta releases at their own risk. Do not rely on the correct functioning or performance of beta releases, or on any accompanying documentation or materials. Features and APIs in beta are subject to change without notice. Any use of the beta releases is entirely at the customer's own risk.
 
-A seguinte oportunidade de programa beta está disponível no momento:
-
-### Pipelines no nível da Web para o AEM Managed Services {#web-tier-pipelines}
-
-O Cloud Manager agora oferece suporte a Pipelines de camada da Web dedicados para programas AMS, permitindo que as equipes implantem configurações de nível da Dispatcher e da Web independentemente de implantações de pilha completa. Isso permite uma iteração mais rápida em alterações no nível da Web, ao mesmo tempo que reduz execuções desnecessárias de pipeline completo. Quando um Pipeline no nível da Web é configurado, os pipelines de pilha completa ignoram automaticamente a implantação no nível da Web desse ambiente para evitar conflitos de implantação. A remoção do Pipeline no nível da Web restaura o comportamento de implantação padrão automaticamente.
-
-Para participar da Beta, entre em contato com o engenheiro de sucesso do cliente da Adobe para saber mais.
-
+The following beta program opportunity is currently available:
+-->
 
 ## Correções de erros {#bug-fixes}
 
-* O teste de segurança pós-implantação falha intermitentemente. Em programas do Adobe Managed Services, a verificação de configuração SSL do teste de segurança pós-implantação falha intermitentemente em muitos programas e, em seguida, passa por nova tentativa, causando falhas desnecessárias de pipeline. A verificação foi atualizada para que não falhe mais incorretamente. (CMGR-79870)
+
+* A verificação de qualidade do código falha em projetos grandes. A verificação de qualidade do código (SonarQube) gera registros de depuração de vários gigabytes e é interrompida ao verificar determinadas bibliotecas agrupadas, falhando na criação. A verificação foi corrigida e é concluída normalmente em projetos afetados. (CMGR-80025)
+
+* A exportação de CSV de uso de sites mostrava rótulos de mês deslocados em um mês. Na página Licença > Detalhes de uso do site, a exportação CSV mostra rótulos de mês alternados um mês antes para usuários em fusos horários atrás de UTC. A exportação agora mostra os rótulos de mês corretos, independentemente do fuso horário do usuário. (CMGR-80903)
+
+* A reutilização de um nome de token de acesso não substitui mais o token existente. A reutilização de um nome de token de acesso existente em um programa substitui o token compartilhado e cria segredos de acesso duplicados. O Cloud Manager agora lida corretamente com a reutilização de nomes de token, evitando substituições e duplicações acidentais. (CMGR-81236)
+
 
 <!--
 Known Issues {#known-issues}
