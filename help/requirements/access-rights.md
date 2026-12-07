@@ -13,11 +13,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: 908623687cda88dd34c8c46c7bad3546a222fb8d
 workflow-type: tm+mt
-source-wordcount: 238
+source-wordcount: '238'
 ht-degree: 34%
-
 ---
-
 # Direitos de acesso {#access-rights}
 
 Saiba mais sobre a Adobe ID e como usá-la para acessar os recursos da Experience Cloud.
